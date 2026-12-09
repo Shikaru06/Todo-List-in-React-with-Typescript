@@ -1,21 +1,10 @@
 # Todo List in React with TypeScript
 
-## Author
-Fernando Ortega Lomeli
-
-## Assignment and Subject
+## Fernando Ortega Lomeli
 - **Assignment:** CE9.1 - Todo List in React with TypeScript
-- **Subject:** DWEC
 
 ## Description
 This is a simple Todo List web app made with React and TypeScript.
-With this app, you can:
-- Add new tasks.
-- Mark tasks as done or not done.
-- Delete one task.
-- Delete all completed tasks.
-- See how many tasks are pending.
-- Save your tasks in the browser using `localStorage`.
 
 ## How to Run the Project
 1. Open a terminal inside the project folder.
