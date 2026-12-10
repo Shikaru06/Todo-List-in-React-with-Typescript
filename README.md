@@ -18,5 +18,5 @@ This is a simple Todo List web app made with React and TypeScript.
    ```
 4. Open the link shown in the terminal in your browser.
 
-## GitHub Repository
-https://github.com/Shikaru06/Todo-List-in-React-with-Typescript
+## GitHub Pages
+[https://github.com/Shikaru06/Todo-List-in-React-with-Typescript](https://shikaru06.github.io/Todo-List-in-React-with-Typescript/)
